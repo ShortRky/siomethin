@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+}
+
+#input-container {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+
+#situation-input {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    width: 400px;
+    outline: none;
+}
+
+#situation-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#analyze-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #1a1a1a;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#analyze-btn:hover {
+    background: #333;
+}
+
+#void-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+#tooltip {
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.85);
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: none;
+    z-index: 100;
+    text-align: center;
+    max-width: 500px;
+}
+
+#tooltip .sentiment {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+#tooltip .sentiment.positive {
+    color: #00ff88;
+}
+
+#tooltip .sentiment.negative {
+    color: #ff3366;
+}
+
+#tooltip .sentiment.neutral {
+    color: #cccccc;
+}
